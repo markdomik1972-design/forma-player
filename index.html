@@ -3,6 +3,22 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Forma — Audio Player</title>
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="/forma-player/assets/index-BlH4Wa87.js"></script>
-  <link rel="stylesheet" crossorigin href="/forma-player/assets/index-CFEGw301.css">
-</head><body><div id="root"></div></body></html>
+<!-- Start the wave while the player and its 3D dependencies download. -->
+<style>#intro:not([hidden]){z-index:10;color:#271e19;place-items:center;display:grid;position:fixed;inset:0;overflow:hidden}#intro:before{content:"";background:linear-gradient(#0000,#fff 37.5%);position:absolute;inset:-60% 0 0}#intro svg{overflow:visible;transform:scale(2.65)}@media (width<=540px){#intro svg{transform:scale(2.2)}}#intro:not([hidden]) rect{transform-origin:50%;transform-box:fill-box;will-change:transform;animation:forma-wave .84s ease-in-out calc(var(--i) * 80ms) 2}@keyframes forma-wave{0%,to{transform:scaleY(1)}20%{transform:scaleY(.56)}46%{transform:scaleY(1.38)}74%{transform:scaleY(.85)}}@media (prefers-reduced-motion:reduce){#intro:not([hidden]) rect{animation:none}}</style>
+  <script type="module" crossorigin src="/forma-player/assets/index-C9C3jLWr.js"></script>
+  <link rel="stylesheet" crossorigin href="/forma-player/assets/index-CELb_wtW.css">
+</head>
+<body>
+  <div id="intro" role="status" aria-label="Loading Forma">
+    <svg width="37" height="36" viewBox="0 0 37 36" aria-hidden="true">
+      <g id="forma-bars" fill="currentColor" transform="skewX(-13) translate(3 0)">
+        <rect style="--i:0" x="3" y="11.5" width="4.8" height="13" rx="2.4"/>
+        <rect style="--i:1" x="9.6" y="6" width="4.8" height="24" rx="2.4"/>
+        <rect style="--i:2" x="16.2" y="1.5" width="4.8" height="33" rx="2.4"/>
+        <rect style="--i:3" x="22.8" y="5" width="4.8" height="26" rx="2.4"/>
+        <rect style="--i:4" x="29.4" y="9.5" width="4.8" height="17" rx="2.4"/>
+      </g>
+    </svg>
+  </div>
+  <div id="root" inert></div>
+</body></html>
